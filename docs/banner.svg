@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D18"/>
+      <stop offset="55%" stop-color="#0D1628"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect x="2" y="2" width="1196" height="316" rx="15" fill="none" stroke="#06B6D4" stroke-opacity="0.3" stroke-width="2"/>
+
+  <!-- Left 3D-inspired Digital Twin Emblem -->
+  <g transform="translate(110, 160)">
+    <circle cx="0" cy="0" r="64" fill="#0B1221" stroke="url(#accentGrad)" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#06B6D4" stroke-opacity="0.45" stroke-dasharray="8 6" stroke-width="2"/>
+    <polygon points="0,-32 28,-16 28,16 0,32 -28,16 -28,-16" fill="none" stroke="#22D3EE" stroke-width="2.5"/>
+    <line x1="0" y1="-32" x2="0" y2="32" stroke="#3B82F6" stroke-width="1.5" stroke-opacity="0.7"/>
+    <line x1="-28" y1="-16" x2="28" y2="16" stroke="#8B5CF6" stroke-width="1.5" stroke-opacity="0.7"/>
+    <line x1="28" y1="-16" x2="-28" y2="16" stroke="#06B6D4" stroke-width="1.5" stroke-opacity="0.7"/>
+    <circle cx="0" cy="0" r="6" fill="#22D3EE"/>
+  </g>
+
+  <!-- Title & Tagline -->
+  <text x="215" y="128" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="54" font-weight="700" fill="#F8FAFC" letter-spacing="-1">
+    TwinSense <tspan fill="#22D3EE">AI</tspan>
+  </text>
+  <text x="217" y="170" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="22" font-weight="500" fill="#94A3B8">
+    Predict Failures Before They Happen.
+  </text>
+  <text x="217" y="208" font-family="JetBrains Mono, monospace" font-size="14" fill="#38BDF8">
+    3D Digital Twins  ·  WebSocket Telemetry  ·  XGBoost &amp; Isolation Forest  ·  PyTorch RUL
+  </text>
+
+  <!-- Right Telemetry Pulse Graphic -->
+  <polyline fill="none" stroke="url(#accentGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+    points="860,210 905,210 925,165 945,235 968,140 990,220 1015,180 1035,210 1130,210"/>
+  <circle cx="968" cy="140" r="5" fill="#22D3EE"/>
+  <text x="860" y="246" font-family="JetBrains Mono, monospace" font-size="12" fill="#64748B">
+    REAL-TIME ANOMALY &amp; RUL INFERENCE
+  </text>
+</svg>
+
